@@ -72,7 +72,7 @@ i like understanding what happens beyond the abstraction and building systems th
 <p align="center">
   <img
     width="420"
-    src="https://github-stats-extended.vercel.app/api?username=BryanPinheiro77&show_icons=true&include_all_commits=true&theme=dark&hide_title=true&v=2"
+    src="https://github-stats-extended.vercel.app/api?username=BryanPinheiro77&show_icons=true&include_all_commits=true&theme=dark&hide_title=true"
   />
   <img
     width="320"
